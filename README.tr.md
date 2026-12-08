@@ -27,7 +27,7 @@ Ben Erol Tasci. Voyagerroc Technologies adıyla çevrimdışı çalışan Androi
 </picture>
 </a>
 
-**PayRadar** · 2.4.1 (22) sürümü, 24 Kasım 2026'dan beri Google Play kapalı testte (Alpha). Ödeyeceklerinizi ve alacaklarınızı tek akışta izleyin; gün özeti, takvim ve plan da var, hatırlatmalar cihazda çalışır. 2.4.1'de yeni: Ortak Defter Excel dosyası olarak indirilir, silinen defter kalemleri 30 gün boyunca geri getirilebilir ve Defter açıkken ekran görüntüsü alınmaz (Ayarlar'dan kapatılabilir). Kaynak kodu özeldir. Ekran, 2.4.1 sürümünün kurgusal örnek verili gerçek bir emülatör görüntüsüdür. [Ürün sayfası](https://voyagerroctechnologies.com/urunler/payradar/)
+**PayRadar** · 2.4.3 (24) sürümü, 7 Aralık 2026'dan beri Google Play kapalı testte (Alpha). Ödeyeceklerinizi ve alacaklarınızı tek akışta izleyin; gün özeti, takvim ve plan da var, hatırlatmalar cihazda çalışır. 2.4.3'te yeni: arayüz her telefonda Türkçe açılır, vadesi gelen kayıt yokken akışta boş ilerleme satırları gösterilmez ve arka plandaki hatırlatma kontrolü yalnızca bildirim izni verilmişken çalışır. 2.4.1'den beri Ortak Defter Excel dosyası olarak indirilir, silinen defter kalemleri 30 gün boyunca geri getirilebilir ve Defter açıkken ekran görüntüsü alınmaz (Ayarlar'dan kapatılabilir). Kaynak kodu özeldir. Ekran, 2.4.1 sürümünün kurgusal örnek verili gerçek bir emülatör görüntüsüdür. [Ürün sayfası](https://voyagerroctechnologies.com/urunler/payradar/)
 
 <a href="https://github.com/Voyagerroc/voyagerroc-forge">
 <picture>
