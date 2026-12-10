@@ -1,8 +1,8 @@
 <p align="right"><a href="README.tr.md">Türkçe</a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v3-en-dark.webp">
-  <img src="assets/banner-v3-en-light.webp" alt="Erol Tasci, Voyagerroc Technologies: Android apps that work offline, and small tools for developers, beside a real PayRadar screen, in its Turkish interface, with fictional sample data." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v4-en-dark.webp">
+  <img src="assets/banner-v4-en-light.webp" alt="Erol Tasci, Voyagerroc Technologies: Android apps that work offline, and small tools for developers, beside a real PayRadar 2.4.5 screen with fictional sample data." width="100%">
 </picture>
 
 I'm Erol Tasci. I build Android apps that work offline and small tools for developers, as Voyagerroc Technologies. I write the scope down before the work starts, and each project below says what is finished and what is not.
@@ -22,12 +22,12 @@ I'm Erol Tasci. I build Android apps that work offline and small tools for devel
 
 <a href="https://voyagerroctechnologies.com/en/products/payradar/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-payradar-v2-4-1-en-dark.webp">
-  <img src="assets/work-payradar-v2-4-1-en-light.webp" alt="PayRadar, version 2.4.1, closed test on Google Play: what you owe and what you are owed in one flow, with a day summary, beside a real emulator screen, in its Turkish interface, with fictional sample data." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-payradar-v2-4-5-en-dark.webp">
+  <img src="assets/work-payradar-v2-4-5-en-light.webp" alt="PayRadar, version 2.4.5, in Google review for the Play closed test: what you owe and what you are owed in one flow, with a day summary, beside a real emulator screen of 2.4.5 with fictional sample data." width="100%">
 </picture>
 </a>
 
-**PayRadar** · version 2.4.3 (24), Google Play closed test (Alpha) since 7 December 2026. Follow what you owe and what you are owed in one flow, with a day summary, calendar and plan, and local reminders. New in 2.4.3: the interface opens in Turkish on every phone, the flow hides empty progress lines when nothing is due, and the background reminder check runs only while notification permission is granted. Since 2.4.1 the Shared Ledger downloads as an Excel file, deleted ledger entries can be restored for 30 days, and screenshots are blocked while the ledger is open (this can be turned off in Settings). The source code is private. The screen and the tour are real emulator captures of 2.4.1 with fictional sample data; the app interface is in Turkish. [Product page](https://voyagerroctechnologies.com/en/products/payradar/) · [60-second screen tour of 2.4.1](https://voyagerroctechnologies.com/assets/demos/payradar-native-241-20261124-en.mp4)
+**PayRadar** · version 2.4.5 (26) was sent to Google review for the Play closed test (Alpha) on 10 December 2026. It reaches testers once Google approves it, and it is not public. Follow what you owe and what you are owed in one flow, with a day summary, calendar and plan, and local reminders. In 2.4.5: the interface comes in five languages (English by default, Turkish, Malay, Spanish, and Arabic right to left), and PayRadar can use a language of its own, apart from the phone's; a category suggestion learns only on the phone; the legal texts are version 2026-12-09; and the look is calmer, with crimson kept for the main action, one figure at the top of the flow, and an Add button that hides while you scroll down. Since 2.4.1 the Shared Ledger downloads as an Excel file, deleted ledger entries can be restored for 30 days, and screenshots are blocked while the ledger is open (this can be turned off in Settings). The screens are real emulator captures of 2.4.5 with fictional sample data. [Product page](https://voyagerroctechnologies.com/en/products/payradar/) · [Screen tour, recorded on 2.4.1](https://voyagerroctechnologies.com/assets/demos/payradar-native-241-20261124-en.mp4)
 
 <a href="https://github.com/Voyagerroc/voyagerroc-forge">
 <picture>
