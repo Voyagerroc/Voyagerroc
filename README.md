@@ -18,7 +18,7 @@ I'm Erol Tasci. I build Android apps that work offline and small tools for devel
 </picture>
 </a>
 
-**LaserDeck** · v2.1.0 pre-release APK. Push-to-talk between two phones over Bluetooth. No internet or account. The screen is a real capture from the 2.1.0 debug build on an Android emulator, idle because no second phone was connected; the app interface is in Turkish. It has not been re-tested on two physical phones for this release. [Repository](https://github.com/Voyagerroc/LaserDeck) · [Release&nbsp;v2.1.0](https://github.com/Voyagerroc/LaserDeck/releases/tag/v2.1.0) · [Product page](https://voyagerroctechnologies.com/en/urunler/laserdeck/)
+**LaserDeck** · v2.1.0 pre-release APK. Push-to-talk between two phones over Bluetooth. It works without internet, a server or an account; the only network call is an update check that carries no user data. The screen is a real capture from the 2.1.0 debug build on an Android emulator, idle because no second phone was connected; the app interface is in Turkish. It has not been re-tested on two physical phones for this release. [Repository](https://github.com/Voyagerroc/LaserDeck) · [Release&nbsp;v2.1.0](https://github.com/Voyagerroc/LaserDeck/releases/tag/v2.1.0) · [Product page](https://voyagerroctechnologies.com/en/products/laserdeck/)
 
 <a href="https://voyagerroctechnologies.com/en/products/payradar/">
 <picture>
@@ -36,7 +36,7 @@ I'm Erol Tasci. I build Android apps that work offline and small tools for devel
 </picture>
 </a>
 
-**Voyagerroc Forge** · v0.3.0 pre-release. A change that carries its own proof: Forge records a change with its pinned commit, the exact diff, SHA-256 digests and named checks, and anyone can re-check the source, the exact change and the static checks. It runs locally for one user, and the hashes carry no signature. The screen is a capture of Forge's own interface on a local fixture. [Repository](https://github.com/Voyagerroc/voyagerroc-forge) · [Release&nbsp;v0.3.0](https://github.com/Voyagerroc/voyagerroc-forge/releases/tag/v0.3.0)
+**Voyagerroc Forge** · v0.3.0 pre-release. A change that carries its own proof: Forge records a change with its pinned commit, the exact diff, SHA-256 digests and named checks, and anyone can re-check the source, the exact change and the static checks. It runs locally for one user, and the hashes carry no signature. The screen is a capture of Forge's own interface on a local fixture. [Repository](https://github.com/Voyagerroc/voyagerroc-forge) · [Release&nbsp;v0.3.0](https://github.com/Voyagerroc/voyagerroc-forge/releases/tag/v0.3.0) · [Product page](https://voyagerroctechnologies.com/en/products/forge/)
 
 <a href="https://github.com/Voyagerroc/AptFlow">
 <picture>
@@ -49,14 +49,22 @@ I'm Erol Tasci. I build Android apps that work offline and small tools for devel
 
 ## Also here
 
+- [Tabela](https://voyagerroctechnologies.com/en/products/tabela/): a football analysis web app with fixtures and probabilistic score estimates. Web version 1.2.0 is live; the source is private.
+- [EİP](https://voyagerroctechnologies.com/en/products/eip/): a platform for reviewing candidates with documents and work samples. The public landing and sign-in pages are open; end-to-end use is not yet verified, and the source is private.
 - [yason-terraces](https://github.com/Voyagerroc/yason-terraces): a static showcase site for an architectural hospitality project. [Live preview](https://voyagerroc.github.io/yason-terraces/)
 - [notion-ai-skill](https://github.com/Voyagerroc/notion-ai-skill): agent instructions and installers for an unofficial local Notion AI bridge.
 - [notion2api](https://github.com/Voyagerroc/notion2api): an unofficial Python command-line tool and local API bridge for Notion AI. It needs your own eligible account.
 
 ## Upstream contributions
 
-Pull requests to other projects that were merged:
+Pull requests to other projects that were merged, newest first:
 
+- [nimblebrain #2243](https://github.com/NimbleBrainInc/nimblebrain/pull/2243): log caller-side errors in the Python server SDK at warning level
+- [jusText #60](https://github.com/miso-belica/jusText/pull/60): raise one documented exception from every decoding path
+- [victoria-launcher #197](https://github.com/adelmonte/victoria-launcher/pull/197): let a tap on a widget under the edge strip reach the widget
+- [PennyWise #1503](https://github.com/sarim2000/pennywiseai-tracker/pull/1503): name the card purchase type "Card spend" instead of "Credit"
+- [TokenJam #795](https://github.com/Metabuilder-Labs/tokenjam/pull/795): derive the asserted cost-row fields from the data class
+- [AutoPWN Suite #121](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/121): say that the host file is ignored when a target is set
 - [lithent #122](https://github.com/superlucky84/lithent/pull/122): add a README for the SSR package
 - [Islet #211](https://github.com/goprocker/Islet/pull/211): add area and pressure kinds to the Units tool
 - [Opgit #12](https://github.com/elisAITech/Opgit/pull/12): trim the search query before filtering

@@ -18,7 +18,7 @@ Ben Erol Tasci. Voyagerroc Technologies adıyla çevrimdışı çalışan Androi
 </picture>
 </a>
 
-**LaserDeck** · v2.1.0 ön sürüm APK. İki telefon arasında Bluetooth ile bas-konuş. İnternet ya da hesap yok. Ekran, 2.1.0 hata ayıklama sürümünün Android emülatöründeki gerçek bir görüntüsüdür; ikinci telefon bağlı olmadığı için boşta durumundadır. Bu sürüm iki gerçek telefonda yeniden denenmemiştir. [Depo](https://github.com/Voyagerroc/LaserDeck) · [v2.1.0&nbsp;sürümü](https://github.com/Voyagerroc/LaserDeck/releases/tag/v2.1.0) · [Ürün sayfası](https://voyagerroctechnologies.com/urunler/laserdeck/)
+**LaserDeck** · v2.1.0 ön sürüm APK. İki telefon arasında Bluetooth ile bas-konuş. İnternet, sunucu ya da hesap gerekmez; tek ağ çağrısı, kullanıcı verisi taşımayan güncelleme denetimidir. Ekran, 2.1.0 hata ayıklama sürümünün Android emülatöründeki gerçek bir görüntüsüdür; ikinci telefon bağlı olmadığı için boşta durumundadır. Bu sürüm iki gerçek telefonda yeniden denenmemiştir. [Depo](https://github.com/Voyagerroc/LaserDeck) · [v2.1.0&nbsp;sürümü](https://github.com/Voyagerroc/LaserDeck/releases/tag/v2.1.0) · [Ürün sayfası](https://voyagerroctechnologies.com/urunler/laserdeck/)
 
 <a href="https://voyagerroctechnologies.com/urunler/payradar/">
 <picture>
@@ -27,7 +27,7 @@ Ben Erol Tasci. Voyagerroc Technologies adıyla çevrimdışı çalışan Androi
 </picture>
 </a>
 
-**PayRadar** · 2.4.5 (26) sürümü 10 Aralık 2026'dan beri Google Play kapalı testinde (Alpha) testçilerdedir; testçiler katılmayı kendileri seçer, herkese açık değildir. Arayüz beş dilde gelir (varsayılan İngilizce, Türkçe, Malayca, İspanyolca ve sağdan sola Arapça) ve PayRadar, Ayarlar'dan telefondan ayrı kendi dilini kullanabilir; mevcut kurulum güncellemeden sonra siz değiştirene kadar Türkçe kalır. Beş dil testçilere ilk kez 8 Aralık 2026'da 2.4.4 (25) ile ulaştı. Ödeyeceklerinizi ve alacaklarınızı tek akışta izleyin; gün özeti, takvim ve plan da var, hatırlatmalar cihazda çalışır. 2.4.5'te: kategori önerisi yalnızca telefonda öğrenir; yasal metinler 2026-12-09 sürümüdür; görünüm sadeleşti: kırmızı yalnızca ana işlemde, akışın üstünde tek bir tutar var ve Ekle düğmesi aşağı kaydırırken gizlenir. 2.4.1'den beri Ortak Defter Excel dosyası olarak indirilir, silinen defter kalemleri 30 gün boyunca geri getirilebilir ve Defter açıkken ekran görüntüsü alınmaz (Ayarlar'dan kapatılabilir). Ekranlar, 2.4.5 sürümünün kurgusal örnek verili gerçek emülatör görüntüleridir. [Ürün sayfası](https://voyagerroctechnologies.com/urunler/payradar/)
+**PayRadar** · 2.4.5 (26) sürümü 10 Aralık 2026'dan beri Google Play kapalı testinde (Alpha) testçilerdedir; testçiler katılmayı kendileri seçer, herkese açık değildir. Arayüz beş dilde gelir (varsayılan İngilizce, Türkçe, Malayca, İspanyolca ve sağdan sola Arapça) ve PayRadar, Ayarlar'dan telefondan ayrı kendi dilini kullanabilir; mevcut kurulum güncellemeden sonra siz değiştirene kadar Türkçe kalır. Beş dil testçilere ilk kez 8 Aralık 2026'da 2.4.4 (25) ile ulaştı. Ödeyeceklerinizi ve alacaklarınızı tek akışta izleyin; gün özeti, takvim ve plan da var, hatırlatmalar cihazda çalışır. 2.4.5'te: kategori önerisi yalnızca telefonda öğrenir; yasal metinler 2026-12-09 sürümüdür; görünüm sadeleşti: kırmızı yalnızca ana işlemde, akışın üstünde tek bir tutar var ve Ekle düğmesi aşağı kaydırırken gizlenir. 2.4.1'den beri Ortak Defter Excel dosyası olarak indirilir, silinen defter kalemleri 30 gün boyunca geri getirilebilir ve Defter açıkken ekran görüntüsü alınmaz (Ayarlar'dan kapatılabilir). Ekranlar, 2.4.5 sürümünün kurgusal örnek verili gerçek emülatör görüntüleridir. [Ürün sayfası](https://voyagerroctechnologies.com/urunler/payradar/) · [Ekran turu, 2.4.1 sürümünde kaydedildi](https://voyagerroctechnologies.com/assets/demos/payradar-native-241-20261124.mp4)
 
 <a href="https://github.com/Voyagerroc/voyagerroc-forge">
 <picture>
@@ -36,7 +36,7 @@ Ben Erol Tasci. Voyagerroc Technologies adıyla çevrimdışı çalışan Androi
 </picture>
 </a>
 
-**Voyagerroc Forge** · v0.3.0 ön sürüm. Kendi kanıtını taşıyan değişiklik: Forge bir değişikliği sabitlenmiş commit'i, birebir diff'i, SHA-256 değerleri ve adlandırılmış kontrolleriyle kaydeder; kaynağı, birebir değişikliği ve statik kontrolleri herkes yeniden denetleyebilir. Tek kullanıcı için yerelde çalışır, hash değerlerinde imza yoktur. Ekran, Forge'un kendi arayüzünün yerel bir test düzeneğindeki görüntüsüdür. [Depo](https://github.com/Voyagerroc/voyagerroc-forge) · [v0.3.0&nbsp;sürümü](https://github.com/Voyagerroc/voyagerroc-forge/releases/tag/v0.3.0)
+**Voyagerroc Forge** · v0.3.0 ön sürüm. Kendi kanıtını taşıyan değişiklik: Forge bir değişikliği sabitlenmiş commit'i, birebir diff'i, SHA-256 değerleri ve adlandırılmış kontrolleriyle kaydeder; kaynağı, birebir değişikliği ve statik kontrolleri herkes yeniden denetleyebilir. Tek kullanıcı için yerelde çalışır, hash değerlerinde imza yoktur. Ekran, Forge'un kendi arayüzünün yerel bir test düzeneğindeki görüntüsüdür. [Depo](https://github.com/Voyagerroc/voyagerroc-forge) · [v0.3.0&nbsp;sürümü](https://github.com/Voyagerroc/voyagerroc-forge/releases/tag/v0.3.0) · [Ürün sayfası](https://voyagerroctechnologies.com/urunler/forge/)
 
 <a href="https://github.com/Voyagerroc/AptFlow">
 <picture>
@@ -49,14 +49,22 @@ Ben Erol Tasci. Voyagerroc Technologies adıyla çevrimdışı çalışan Androi
 
 ## Burada ayrıca
 
+- [Tabela](https://voyagerroctechnologies.com/urunler/tabela/): fikstür ve olasılıksal skor tahminleri sunan futbol analizi web uygulaması. Web 1.2.0 sürümü yayında; kaynak kodu özeldir.
+- [EİP](https://voyagerroctechnologies.com/urunler/eip/): adayları belgeler ve çalışma örnekleriyle değerlendirme platformu. Tanıtım ve giriş sayfaları açık; uçtan uca kullanım henüz doğrulanmadı, kaynak kodu özeldir.
 - [yason-terraces](https://github.com/Voyagerroc/yason-terraces): mimari bir konaklama projesi için statik vitrin sitesi. [Canlı önizleme](https://voyagerroc.github.io/yason-terraces/)
 - [notion-ai-skill](https://github.com/Voyagerroc/notion-ai-skill): resmî olmayan yerel bir Notion AI köprüsü için ajan yönergeleri ve kurulum betikleri.
 - [notion2api](https://github.com/Voyagerroc/notion2api): Notion AI için resmî olmayan Python komut satırı aracı ve yerel API köprüsü. Notion AI'ye erişimi olan kendi hesabınız gerekir.
 
 ## Dış projelere katkılar
 
-Diğer projelere gönderilen ve birleştirilen çekme istekleri:
+Diğer projelere gönderilen ve birleştirilen çekme istekleri, en yeniden eskiye:
 
+- [nimblebrain #2243](https://github.com/NimbleBrainInc/nimblebrain/pull/2243): Python sunucu SDK'sında çağıran kaynaklı hatalar uyarı düzeyinde kaydedildi
+- [jusText #60](https://github.com/miso-belica/jusText/pull/60): Her çözme yolundan belgelenmiş tek bir istisna yükseltildi
+- [victoria-launcher #197](https://github.com/adelmonte/victoria-launcher/pull/197): Kenar şeridinin altındaki bileşene yapılan dokunuş bileşene ulaştırıldı
+- [PennyWise #1503](https://github.com/sarim2000/pennywiseai-tracker/pull/1503): Kart harcaması türünün adı "Credit" yerine "Card spend" oldu
+- [TokenJam #795](https://github.com/Metabuilder-Labs/tokenjam/pull/795): Denetlenen maliyet satırı alanları veri sınıfından türetildi
+- [AutoPWN Suite #121](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/121): Hedef verildiğinde ana makine dosyasının yok sayıldığı belirtildi
 - [lithent #122](https://github.com/superlucky84/lithent/pull/122): SSR paketi için README eklendi
 - [Islet #211](https://github.com/goprocker/Islet/pull/211): Birimler aracına alan ve basınç türleri eklendi
 - [Opgit #12](https://github.com/elisAITech/Opgit/pull/12): Filtrelemeden önce arama sorgusu kırpıldı
