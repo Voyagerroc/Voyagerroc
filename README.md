@@ -72,4 +72,4 @@ Pull requests to other projects that were merged, newest first:
 
 ---
 
-Voyagerroc Technologies · [voyagerroctechnologies.com](https://voyagerroctechnologies.com/en/) · [erol@voyagerroctechnologies.com](mailto:erol@voyagerroctechnologies.com)
+Voyagerroc Technologies · [voyagerroctechnologies.com](https://voyagerroctechnologies.com/en/) · [Contact](https://voyagerroctechnologies.com/en/legal/contact/)

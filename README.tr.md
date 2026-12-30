@@ -72,4 +72,4 @@ Diğer projelere gönderilen ve birleştirilen çekme istekleri, en yeniden eski
 
 ---
 
-Voyagerroc Technologies · [voyagerroctechnologies.com](https://voyagerroctechnologies.com/) · [erol@voyagerroctechnologies.com](mailto:erol@voyagerroctechnologies.com)
+Voyagerroc Technologies · [voyagerroctechnologies.com](https://voyagerroctechnologies.com/) · [İletişim](https://voyagerroctechnologies.com/yasal/iletisim/)
